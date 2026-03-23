@@ -1,0 +1,29 @@
+      
+// {
+//   "extends": "@react-native/typescript-config",
+//   "include": ["**/*.ts", "**/*.tsx"],
+//   "exclude": ["**/node_modules", "**/Pods"]
+// }
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "target": "esnext",
+    "noImplicitAny": false,
+    "module": "esnext",
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "skipLibCheck": true,
+
+    "lib": ["esnext", "dom"],
+
+    "moduleResolution": "bundler",   // FIX 1: required for customConditions
+
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+
+    "ignoreDeprecations": "6.0"      // FIX 2: silence node10 deprecation
+  }
+}
+
+
